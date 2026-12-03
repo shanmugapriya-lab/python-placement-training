@@ -1,0 +1,11 @@
+#student average &total
+s_Name=input("enter student name:")
+RollNo=input("enter RollNo:")
+department=input("enter department:")
+a=int(input("Enter mark 1:"))
+b=int(input("Enter mark 2:"))
+c=int(input("Enter mark 3:"))
+d=int(input("Enter mark 4:"))
+e=int(input("Enter mark 5:"))
+print("Total:", a+b+c+d+e)
+print("Average mark:",(a+b+c+d+e)/5)

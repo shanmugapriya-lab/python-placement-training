@@ -1,0 +1,6 @@
+l=float(input("Enter length value:"))
+w=float(input("Enter width value:"))
+a=float(input("Enter value to find square and cube:"))
+print("Area of rectangle:",l*w)
+print("square value:",a*a)
+print("cube value:",a*a*a)
