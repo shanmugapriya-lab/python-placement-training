@@ -1,4 +1,4 @@
-n=tuple(map(int,input("Enter the sentence:").split()))
+n=tuple(map(int,input("Enter the element:").split()))
 d=()
 for i in n:
     if i not in d:
